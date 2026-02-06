@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stoppeklokke</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <div class="lys">
+      <div id="red"></div>
+      <div id="yellow"></div>
+      <div id="orange"></div>
+      <div id="green"></div>
+    </div>
+
+    <button class="trafikklys" onclick="byttelys('red')">rød</button>
+    <button class="trafikklys" onclick="byttelys('yellow')">gul</button>
+    <button class="trafikklys" onclick="byttelys('green')">grønn</button>
+    <button class="trafikklys" onclick="trafikklys()">trafikklys</button>
+
+    <script>
+      let timeout;
+
+      function byttelys(color) {
+        document.getElementById(color).style.backgroundColor = color;
+      }
+      function myFunction() {
+        // ikke en del og koden. men bare en forstålese på hvordan set-timeout
+        timeout = setTimeout(3000);
+      }
+
+      function trafikklys() {
+        // denne fuctionen gjør som at lyse deleyer hverandre i 2sec
+        byttelys("red");
+        setTimeout(() => {
+          byttelys("yellow");
+        }, 2000);
+
+        setTimeout(() => {
+          byttelys("green");
+        }, 4000);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+.lys{
+    width: 120px;
+    background: rgb(10, 175, 235);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#red,#yellow, #green {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+   background-color: beige;
+    margin: 10px auto;
+}
+.trafikklys {
+     width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgb(13, 211, 218);
+    margin: 10px auto;
+}

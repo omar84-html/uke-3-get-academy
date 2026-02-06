@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>this oppgave</title>
+    <link rel="stylesheet" href="style3.css" />
+  </head>
+  <body>
+    <div id="display"></div>
+
+    <button onclick="tastatur(this)">A</button>
+    <button onclick="tastatur(this)">B</button>
+    <button onclick="tastatur(this)">C</button>
+
+    <script>
+      let tekst = "";
+
+      function tastatur(knapp) {
+        tekst += knapp.innerText;
+        document.getElementById("display").innerText = tekst;
+      }
+    </script>
+
+    <button></button>
+  </body>
+</html>
